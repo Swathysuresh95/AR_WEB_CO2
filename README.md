@@ -41,4 +41,4 @@ This is a visualisation prototype, not a validated climate projection or officia
 
 ## Related research
 
-[Scientific research portfolio](https://swathy-suresh-portfolio.cabledmulberry32.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/swathy-suresh-8179b0165/)
+[Scientific research portfolio](https://swathy-suresh-portfolio.web.app/) · [LinkedIn](https://www.linkedin.com/in/swathy-suresh-8179b0165/)
